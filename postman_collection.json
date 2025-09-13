@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "Investo Demo Postman",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Kite Login URL",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/kite/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "kite",
+            "login"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Open Mock Login page",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/kite/mock-login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "kite",
+            "mock-login"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Place Order (demo)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"symbol\": \"TCS\", \"qty\": 1, \"side\": \"BUY\"}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/orders/place",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "orders",
+            "place"
+          ]
+        }
+      }
+    }
+  ]
+}
